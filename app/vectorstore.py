@@ -3,7 +3,7 @@
 选择本地哈希 embedding 而非在线 embedding 模型的原因：
 1. 零网络依赖，代码在任意环境可直接跑通验证；
 2. 确定性输出，便于评测集回归比对；
-3. 演示场景足够。生产环境应替换为真实语义 embedding 模型。
+3. 演示场景足够。生产环境应替换为真实语义 embedding 模型 [选型需查官方文档与基准]。
 """
 from __future__ import annotations
 

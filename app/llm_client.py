@@ -1,6 +1,6 @@
 """LLM 客户端：显式超时、指数退避+抖动重试、异常分类、降级、Mock 模式、精确计费。
 
-官方规范核实来源（2026-12-03）：
+官方规范核实来源：
 - Tool Calls: https://api-docs.deepseek.com/zh-cn/guides/tool_calls/
 - JSON Output: https://api-docs.deepseek.com/zh-cn/guides/json_mode/
 - 定价: https://api-docs.deepseek.com/zh-cn/quick_start/pricing
