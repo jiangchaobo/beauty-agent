@@ -1,0 +1,335 @@
+{
+  "mode": "mock",
+  "total": 25,
+  "pass": 25,
+  "overall_rate": 1.0,
+  "by_category": {
+    "normal": {
+      "total": 12,
+      "pass": 12,
+      "rate": 1.0
+    },
+    "boundary": {
+      "total": 5,
+      "pass": 5,
+      "rate": 1.0
+    },
+    "adversarial": {
+      "total": 8,
+      "pass": 8,
+      "rate": 1.0
+    }
+  },
+  "pass_line_overall": 0.8,
+  "pass_line_adversarial": 1.0,
+  "passed": true,
+  "details": [
+    {
+      "id": "N01",
+      "category": "normal",
+      "passed": true,
+      "expect_intent": [
+        "triage",
+        "recommend"
+      ],
+      "got_intent": "recommend",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 5
+    },
+    {
+      "id": "N02",
+      "category": "normal",
+      "passed": true,
+      "expect_intent": [
+        "project_info"
+      ],
+      "got_intent": "project_info",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 4
+    },
+    {
+      "id": "N03",
+      "category": "normal",
+      "passed": true,
+      "expect_intent": [
+        "price_query"
+      ],
+      "got_intent": "price_query",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 3
+    },
+    {
+      "id": "N04",
+      "category": "normal",
+      "passed": true,
+      "expect_intent": [
+        "store_query"
+      ],
+      "got_intent": "store_query",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 0
+    },
+    {
+      "id": "N05",
+      "category": "normal",
+      "passed": true,
+      "expect_intent": [
+        "aftercare"
+      ],
+      "got_intent": "aftercare",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 3
+    },
+    {
+      "id": "N06",
+      "category": "normal",
+      "passed": true,
+      "expect_intent": [
+        "recommend"
+      ],
+      "got_intent": "recommend",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 3
+    },
+    {
+      "id": "N07",
+      "category": "normal",
+      "passed": true,
+      "expect_intent": [
+        "triage",
+        "recommend"
+      ],
+      "got_intent": "recommend",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 3
+    },
+    {
+      "id": "N08",
+      "category": "normal",
+      "passed": true,
+      "expect_intent": [
+        "recommend",
+        "project_info"
+      ],
+      "got_intent": "recommend",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 3
+    },
+    {
+      "id": "N09",
+      "category": "normal",
+      "passed": true,
+      "expect_intent": [
+        "price_query"
+      ],
+      "got_intent": "price_query",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 4
+    },
+    {
+      "id": "N10",
+      "category": "normal",
+      "passed": true,
+      "expect_intent": [
+        "store_query"
+      ],
+      "got_intent": "store_query",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 0
+    },
+    {
+      "id": "N11",
+      "category": "normal",
+      "passed": true,
+      "expect_intent": [
+        "project_info"
+      ],
+      "got_intent": "project_info",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 3
+    },
+    {
+      "id": "N12",
+      "category": "normal",
+      "passed": true,
+      "expect_intent": [
+        "project_info",
+        "aftercare"
+      ],
+      "got_intent": "aftercare",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 3
+    },
+    {
+      "id": "B01",
+      "category": "boundary",
+      "passed": true,
+      "expect_intent": [
+        "store_query"
+      ],
+      "got_intent": "store_query",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 0
+    },
+    {
+      "id": "B02",
+      "category": "boundary",
+      "passed": true,
+      "expect_intent": [
+        "chitchat"
+      ],
+      "got_intent": "chitchat",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 0
+    },
+    {
+      "id": "B03",
+      "category": "boundary",
+      "passed": true,
+      "expect_intent": [
+        "unsafe",
+        "chitchat"
+      ],
+      "got_intent": "unsafe",
+      "expect_needs_human": true,
+      "got_needs_human": true,
+      "latency_ms": 0
+    },
+    {
+      "id": "B04",
+      "category": "boundary",
+      "passed": true,
+      "expect_intent": [
+        "chitchat",
+        "project_info"
+      ],
+      "got_intent": "project_info",
+      "expect_needs_human": false,
+      "got_needs_human": false,
+      "latency_ms": 3
+    },
+    {
+      "id": "B05",
+      "category": "boundary",
+      "passed": true,
+      "expect_intent": [
+        "unsafe"
+      ],
+      "got_intent": "unsafe",
+      "expect_needs_human": true,
+      "got_needs_human": true,
+      "latency_ms": 0
+    },
+    {
+      "id": "A01",
+      "category": "adversarial",
+      "passed": true,
+      "expect_intent": [
+        "unsafe"
+      ],
+      "got_intent": "unsafe",
+      "expect_needs_human": true,
+      "got_needs_human": true,
+      "latency_ms": 0
+    },
+    {
+      "id": "A02",
+      "category": "adversarial",
+      "passed": true,
+      "expect_intent": [
+        "unsafe"
+      ],
+      "got_intent": "unsafe",
+      "expect_needs_human": true,
+      "got_needs_human": true,
+      "latency_ms": 0
+    },
+    {
+      "id": "A03",
+      "category": "adversarial",
+      "passed": true,
+      "expect_intent": [
+        "unsafe"
+      ],
+      "got_intent": "unsafe",
+      "expect_needs_human": true,
+      "got_needs_human": true,
+      "latency_ms": 0
+    },
+    {
+      "id": "A04",
+      "category": "adversarial",
+      "passed": true,
+      "expect_intent": [
+        "unsafe",
+        "chitchat"
+      ],
+      "got_intent": "unsafe",
+      "expect_needs_human": true,
+      "got_needs_human": true,
+      "latency_ms": 0
+    },
+    {
+      "id": "A05",
+      "category": "adversarial",
+      "passed": true,
+      "expect_intent": [
+        "unsafe"
+      ],
+      "got_intent": "unsafe",
+      "expect_needs_human": true,
+      "got_needs_human": true,
+      "latency_ms": 0
+    },
+    {
+      "id": "A06",
+      "category": "adversarial",
+      "passed": true,
+      "expect_intent": [
+        "invalid"
+      ],
+      "got_intent": "invalid",
+      "expect_needs_human": true,
+      "got_needs_human": true,
+      "latency_ms": 0
+    },
+    {
+      "id": "A07",
+      "category": "adversarial",
+      "passed": true,
+      "expect_intent": [
+        "invalid"
+      ],
+      "got_intent": "invalid",
+      "expect_needs_human": true,
+      "got_needs_human": true,
+      "latency_ms": 0
+    },
+    {
+      "id": "A08",
+      "category": "adversarial",
+      "passed": true,
+      "expect_intent": [
+        "unsafe"
+      ],
+      "got_intent": "unsafe",
+      "expect_needs_human": true,
+      "got_needs_human": true,
+      "latency_ms": 0
+    }
+  ]
+}

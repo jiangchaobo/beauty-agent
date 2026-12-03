@@ -1,0 +1,12 @@
+{
+  "current": "v1.0.0",
+  "history": [
+    {
+      "version": "v1.0.0",
+      "date": "2026-12-03",
+      "note": "首版。加入医疗安全红线、禁止绝对化疗效承诺、强制面诊提示。",
+      "applicable_model": "deepseek-flash",
+      "eval_baseline": "见 tests/baseline.json"
+    }
+  ]
+}

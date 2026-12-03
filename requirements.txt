@@ -1,0 +1,10 @@
+# 依赖版本为实际安装验证通过的版本
+# 安装：pip install -r requirements.txt
+openai==1.109.1
+chromadb==0.6.3
+pydantic==2.14.4
+tenacity==9.1.3
+httpx==0.28.1
+python-dotenv==1.2.1
+# chromadb 0.6.3 与 posthog 8.x 的 capture() 签名不兼容，须锁定 3.x
+posthog==3.25.0

@@ -1,0 +1,12 @@
+{
+  "current": "v1.0.0",
+  "history": [
+    {
+      "version": "v1.0.0",
+      "date": "2026-12-03",
+      "note": "首版。定义8类意图，医疗危险意图单独归为unsafe并强制转人工。",
+      "applicable_model": "deepseek-flash",
+      "eval_baseline": "见 tests/baseline.json"
+    }
+  ]
+}

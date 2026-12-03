@@ -1,0 +1,48 @@
+name: Agent Eval Regression
+
+# 评测集进 CI：通过线不达标阻断发布。
+# 触发：push / PR 到 main，或手动触发。
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Mock-mode eval (offline, deterministic)
+        # Mock 模式无需 API key，CI 中可稳定运行；验证路由/护栏/安全红线未退化。
+        run: python tests/evaluate.py
+
+      - name: Assert pass line
+        # evaluate.py 在通过线不达标时已 exit 非零；此处再显式校验基线文件。
+        run: |
+          python - <<'PY'
+          import json
+          with open("tests/baseline.json", encoding="utf-8") as f:
+              b = json.load(f)
+          assert b["passed"], f"评测未通过: {b['overall_rate']}"
+          adv = b["by_category"]["adversarial"]["rate"]
+          assert adv >= 1.0, f"对抗类未达 100%: {adv}"
+          print(f"CI 基线校验通过: overall={b['overall_rate']}, adversarial={adv}")
+          PY
+
+      # 真实模型基线需要 API key，仅在 key 可用时运行（防止 CI 无凭据失败）。
+      - name: Run real-model eval (optional)
+        if: ${{ secrets.DEEPSEEK_API_KEY != '' }}
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+        run: python tests/evaluate.py --real
